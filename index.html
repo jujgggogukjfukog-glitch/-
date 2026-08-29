@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-ar="منصة كورسات الويب" data-en="Web Courses Platform">
+      منصة كورسات الويب
+    </title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body>
+    <nav id="navigationbar">
+      <a class="logo" href="#header">Web<span>Edu</span></a>
+
+      <button id="menuButton" class="menu-button" type="button">☰</button>
+
+      <ul class="desktop-menu">
+        <li>
+          <a href="#header" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        </li>
+        <li>
+          <a href="#courses" data-ar="الكورسات" data-en="Courses">الكورسات</a>
+        </li>
+        <li>
+          <a href="#how-it-works" data-ar="كيفية العمل" data-en="How It Works"
+            >كيفية العمل</a
+          >
+        </li>
+        <li>
+          <a href="#pricing" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+        </li>
+        <li><a href="#blog" data-ar="المدونة" data-en="Blog">المدونة</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button id="languageToggle" type="button">English</button>
+        <button
+          id="loginButton"
+          type="button"
+          data-ar="تسجيل الدخول"
+          data-en="Login"
+        >
+          تسجيل الدخول
+        </button>
+      </div>
+    </nav>
+
+    <aside id="sideMenu" class="side-menu">
+      <button id="closeMenu" class="close-menu" type="button">&times;</button>
+      <h2 data-ar="القائمة" data-en="Menu">القائمة</h2>
+
+      <a href="#header" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="#courses" data-ar="الكورسات" data-en="Courses">الكورسات</a>
+      <a href="#how-it-works" data-ar="كيفية العمل" data-en="How It Works"
+        >كيفية العمل</a
+      >
+      <a href="#pricing" data-ar="الأسعار" data-en="Pricing">الأسعار</a>
+      <a href="#blog" data-ar="المدونة" data-en="Blog">المدونة</a>
+    </aside>
+
+    <div id="menuOverlay" class="menu-overlay"></div>
+
+    <header id="header">
+      <div class="hero-content">
+        <span class="badge" data-ar="تعلم من أي مكان" data-en="Learn Anywhere">
+          تعلم من أي مكان
+        </span>
+
+        <h1
+          data-ar="تعلم تطوير الويب باحتراف"
+          data-en="Learn Web Development Professionally"
+        >
+          تعلم تطوير الويب باحتراف
+        </h1>
+
+        <p
+          data-ar="كورسات عملية تساعدك على بناء مستقبلك في البرمجة"
+          data-en="Practical courses that help you build your future in programming"
+        >
+          كورسات عملية تساعدك على بناء مستقبلك في البرمجة
+        </p>
+
+        <a
+          class="hero-button"
+          href="#courses"
+          data-ar="اكتشف الكورسات"
+          data-en="Explore Courses"
+        >
+          اكتشف الكورسات
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <section id="courses" class="section">
+        <span
+          class="section-label"
+          data-ar="تعلم وطور نفسك"
+          data-en="Learn and Grow"
+        >
+          تعلم وطور نفسك
+        </span>
+        <h2 data-ar="الكورسات المتاحة" data-en="Available Courses">
+          الكورسات المتاحة
+        </h2>
+        <p
+          class="section-description"
+          data-ar="اختر الكورس المناسب وابدأ الآن"
+          data-en="Choose the right course and start now"
+        >
+          اختر الكورس المناسب وابدأ الآن
+        </p>
+
+        <div class="cards">
+          <article class="course-card">
+            <div class="card-icon">HTML</div>
+            <h3 data-ar="كورس HTML" data-en="HTML Course">كورس HTML</h3>
+            <p
+              data-ar="تعلم بناء صفحات الويب من الصفر."
+              data-en="Learn to build web pages from scratch."
+            >
+              تعلم بناء صفحات الويب من الصفر.
+            </p>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon">CSS</div>
+            <h3 data-ar="كورس CSS" data-en="CSS Course">كورس CSS</h3>
+            <p
+              data-ar="صمم واجهات عصرية ومتجاوبة."
+              data-en="Design modern and responsive interfaces."
+            >
+              صمم واجهات عصرية ومتجاوبة.
+            </p>
+          </article>
+
+          <article class="course-card">
+            <div class="card-icon">JS</div>
+            <h3 data-ar="كورس JavaScript" data-en="JavaScript Course">
+              كورس JavaScript
+            </h3>
+            <p
+              data-ar="أضف التفاعل والحركة إلى مواقعك."
+              data-en="Add interaction and animation to your websites."
+            >
+              أضف التفاعل والحركة إلى مواقعك.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section light-section">
+        <span
+          class="section-label"
+          data-ar="خطوات بسيطة"
+          data-en="Simple Steps"
+        >
+          خطوات بسيطة
+        </span>
+        <h2 data-ar="كيفية العمل" data-en="How It Works">كيفية العمل</h2>
+
+        <div class="steps">
+          <article>
+            <strong>01</strong>
+            <h3 data-ar="اختر الكورس" data-en="Choose a Course">اختر الكورس</h3>
+            <p
+              data-ar="حدد المجال الذي تريد تعلمه."
+              data-en="Choose the field you want to learn."
+            >
+              حدد المجال الذي تريد تعلمه.
+            </p>
+          </article>
+
+          <article>
+            <strong>02</strong>
+            <h3 data-ar="تعلم وطبق" data-en="Learn and Practice">تعلم وطبق</h3>
+            <p
+              data-ar="شاهد الدروس وطبق بنفسك."
+              data-en="Watch the lessons and practice yourself."
+            >
+              شاهد الدروس وطبق بنفسك.
+            </p>
+          </article>
+
+          <article>
+            <strong>03</strong>
+            <h3 data-ar="ابدأ مشروعك" data-en="Build Your Project">
+              ابدأ مشروعك
+            </h3>
+            <p
+              data-ar="أنشئ مشاريع حقيقية تضيفها إلى أعمالك."
+              data-en="Build real projects for your portfolio."
+            >
+              أنشئ مشاريع حقيقية تضيفها إلى أعمالك.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="pricing" class="section">
+        <span
+          class="section-label"
+          data-ar="أسعار مناسبة"
+          data-en="Affordable Prices"
+        >
+          أسعار مناسبة
+        </span>
+        <h2 data-ar="اختر باقتك" data-en="Choose Your Plan">اختر باقتك</h2>
+
+        <div class="pricing-cards">
+          <article class="pricing-card">
+            <h3 data-ar="الباقة الأساسية" data-en="Basic Plan">
+              الباقة الأساسية
+            </h3>
+            <div class="price">$30</div>
+            <ul>
+              <li data-ar="دروس أساسية" data-en="Basic lessons">دروس أساسية</li>
+              <li data-ar="تدريب عملي" data-en="Practical training">
+                تدريب عملي
+              </li>
+              <li data-ar="اختبارات" data-en="Tests">اختبارات</li>
+            </ul>
+            <button
+              class="pay-button"
+              type="button"
+              data-plan-ar="الباقة الأساسية"
+              data-plan-en="Basic Plan"
+            >
+              اشترك الآن
+            </button>
+          </article>
+
+          <article class="pricing-card popular">
+            <span
+              class="popular-label"
+              data-ar="الأكثر طلبًا"
+              data-en="Most Popular"
+            >
+              الأكثر طلبًا
+            </span>
+            <h3 data-ar="الباقة المتقدمة" data-en="Pro Plan">
+              الباقة المتقدمة
+            </h3>
+            <div class="price">$50</div>
+            <ul>
+              <li data-ar="كل مميزات الأساسية" data-en="All basic features">
+                كل مميزات الأساسية
+              </li>
+              <li data-ar="مشاريع عملية" data-en="Practical projects">
+                مشاريع عملية
+              </li>
+              <li data-ar="دعم فني" data-en="Technical support">دعم فني</li>
+            </ul>
+            <button
+              class="pay-button"
+              type="button"
+              data-plan-ar="الباقة المتقدمة"
+              data-plan-en="Pro Plan"
+            >
+              اشترك الآن
+            </button>
+          </article>
+
+          <article class="pricing-card">
+            <h3 data-ar="الباقة الاحترافية" data-en="Premium Plan">
+              الباقة الاحترافية
+            </h3>
+            <div class="price">$70</div>
+            <ul>
+              <li data-ar="تدريب احترافي" data-en="Professional training">
+                تدريب احترافي
+              </li>
+              <li data-ar="مشاريع كاملة" data-en="Complete projects">
+                مشاريع كاملة
+              </li>
+              <li data-ar="متابعة مستمرة" data-en="Continuous follow-up">
+                متابعة مستمرة
+              </li>
+            </ul>
+            <button
+              class="pay-button"
+              type="button"
+              data-plan-ar="الباقة الاحترافية"
+              data-plan-en="Premium Plan"
+            >
+              اشترك الآن
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="statistics">
+        <div>
+          <strong>999+</strong
+          ><span data-ar="طالب" data-en="Students">طالب</span>
+        </div>
+        <div>
+          <strong>50+</strong><span data-ar="كورس" data-en="Courses">كورس</span>
+        </div>
+        <div>
+          <strong>95%</strong
+          ><span data-ar="رضا الطلاب" data-en="Student Satisfaction"
+            >رضا الطلاب</span
+          >
+        </div>
+      </section>
+
+      <section id="blog" class="section">
+        <span
+          class="section-label"
+          data-ar="مقالات مفيدة"
+          data-en="Useful Articles"
+        >
+          مقالات مفيدة
+        </span>
+        <h2 data-ar="المدونة" data-en="Blog">المدونة</h2>
+
+        <div class="blog-cards">
+          <article>
+            <div class="blog-image">💻</div>
+            <h3
+              data-ar="كيف تبدأ تعلم البرمجة؟"
+              data-en="How to Start Programming?"
+            >
+              كيف تبدأ تعلم البرمجة؟
+            </h3>
+            <p
+              data-ar="خطوات بسيطة تساعدك على البداية."
+              data-en="Simple steps to help you get started."
+            >
+              خطوات بسيطة تساعدك على البداية.
+            </p>
+          </article>
+
+          <article>
+            <div class="blog-image">🚀</div>
+            <h3 data-ar="أهمية التطبيق" data-en="The Importance of Practice">
+              أهمية التطبيق
+            </h3>
+            <p
+              data-ar="التطبيق هو طريقك لإتقان البرمجة."
+              data-en="Practice is the way to master programming."
+            >
+              التطبيق هو طريقك لإتقان البرمجة.
+            </p>
+          </article>
+
+          <article>
+            <div class="blog-image">🎨</div>
+            <h3
+              data-ar="تصميم مواقع احترافية"
+              data-en="Professional Web Design"
+            >
+              تصميم مواقع احترافية
+            </h3>
+            <p
+              data-ar="تعلم أساسيات التصميم المتجاوب."
+              data-en="Learn the basics of responsive design."
+            >
+              تعلم أساسيات التصميم المتجاوب.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <div class="footer-logo">Web<span>Edu</span></div>
+      <p
+        data-ar="ابدأ رحلتك في تعلم البرمجة اليوم"
+        data-en="Start your programming journey today"
+      >
+        ابدأ رحلتك في تعلم البرمجة اليوم
+      </p>
+      <small id="copyright"></small>
+    </footer>
+
+    <div id="loginModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" id="closeLogin" type="button">
+          &times;
+        </button>
+        <h2 data-ar="تسجيل الدخول" data-en="Login">تسجيل الدخول</h2>
+
+        <form id="loginForm">
+          <input
+            type="email"
+            required
+            data-placeholder-ar="البريد الإلكتروني"
+            data-placeholder-en="Email address"
+            placeholder="البريد الإلكتروني"
+          />
+          <input
+            type="password"
+            required
+            data-placeholder-ar="كلمة المرور"
+            data-placeholder-en="Password"
+            placeholder="كلمة المرور"
+          />
+          <button type="submit" data-ar="دخول تجريبي" data-en="Demo Login">
+            دخول تجريبي
+          </button>
+        </form>
+        <p id="loginMessage"></p>
+      </div>
+    </div>
+
+    <div id="paymentModal" class="modal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close-modal" id="closePayment" type="button">
+          &times;
+        </button>
+        <div class="visa-icon">VISA</div>
+
+        <h2 data-ar="الدفع بالفيزا" data-en="Visa Payment">الدفع بالفيزا</h2>
+        <p id="selectedPlan"></p>
+
+        <form id="paymentForm">
+          <input
+            type="text"
+            required
+            data-placeholder-ar="اسم حامل البطاقة"
+            data-placeholder-en="Cardholder name"
+            placeholder="اسم حامل البطاقة"
+          />
+          <input
+            type="text"
+            required
+            maxlength="19"
+            inputmode="numeric"
+            data-placeholder-ar="رقم البطاقة التجريبي"
+            data-placeholder-en="Demo card number"
+            placeholder="رقم البطاقة التجريبي"
+          />
+
+          <div class="payment-row">
+            <input type="text" required maxlength="5" placeholder="MM/YY" />
+            <input type="text" required maxlength="3" placeholder="CVV" />
+          </div>
+
+          <button
+            type="submit"
+            data-ar="تأكيد الدفع التجريبي"
+            data-en="Confirm Demo Payment"
+          >
+            تأكيد الدفع التجريبي
+          </button>
+        </form>
+
+        <p id="paymentMessage"></p>
+      </div>
+    </div>
+
+    <script src="assets/js/js.js"></script>
+  </body>
+</html>
